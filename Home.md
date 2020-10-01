@@ -1,0 +1,1 @@
+Aplikasi ini tidak dapat di gunakan, di karenakan dalam tahapan perbaikan dan pengerjaan oleh pemilik aplikasi, dan hal ini di buatkan dengan harapan pemilik aplikasi dapat pekerjaan yang sesuai dengan yang di harapkan. jika ada yang ingin membantu bisa langsung komit saja. 
